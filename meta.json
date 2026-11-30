@@ -2,6 +2,7 @@
   "title": "Ember Documentation",
   "pages": [
     "index",
-    "roadmap"
+    "roadmap",
+    "limits"
   ]
 }
